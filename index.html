@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hannah's wiki site</title>
+
+    <!-- Including the main.css file for styling -->
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Including the Font Awesome CSS library for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+    .btn {
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    }
+
+    .success {background-color: #04AA6D;} /* Green */
+    .success:hover {background-color: #46a049;}
+
+    .info {background-color: #2196F3;} /* Blue */
+    .info:hover {background: #0b7dda;}
+
+    .warning {background-color: #ff9800;} /* Orange */
+    .warning:hover {background: #e68a00;}
+
+    .danger {background-color: #f44336;} /* Red */ 
+    .danger:hover {background: #da190b;}
+
+    .default {background-color: #e7e7e7; color: black;} /* Gray */ 
+    .default:hover {background: #ddd;}
+    </style>
+</head>
+
+<body>
+
+
+    <button class="btn info">Info</button>
+ 
+    <!-- Navigation bar -->
+    <div class="topnav" id="myTopnav">
+        <!-- Active link pointing to the index.html page -->
+        <a class="active" href="index.html">Abstract</a>
+
+        <!-- Links to other sections -->
+        <a href="section1.html">Section 1</a>
+        <a href="section2.html">Section 2</a>
+        <a href="section3.html">Section 3</a>
+
+        <!-- Additional links -->
+        <a href="see_also.html">See Also</a>
+        <a href="references.html">References</a>
+
+        <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links on smaller screens -->
+        <a href="javascript:void(0);" class="icon">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <!-- Page content -->
+    <div class="content">
+        <!-- Abstract section -->
+        For my project, I would like to investigate kelp along the shorelines of the Puget Sound. 
+        I would use the time slider template to show how the kelp populations have changed 
+        over time. This is an important topic because kelp is valuable to biodiversity in 
+        the area, but is dying due to pollution and other human causes. 
+        <br>
+        The Washington State Department of Natural Resources GIS Open Data page has a good 
+        dataset that I could use to display these changes.
+        <br>
+        <br>
+        <br>
+        <img src="img/kelp.png" style="width: 100%; height: auto;">
+        <br>
+        <br>
+        Here is the image source
+        <img src="![https://makingwaves.psp.wa.gov/index.php/2020/11/09/puget-sound-is-losing-its-kelp-but-theres-a-plan-to-save-it/]">
+    </div>
+
+    <!-- Including the main.js file for JavaScript functionality -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
